@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advisor Result</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f5f7fb;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      max-width: 400px;
+      width: 100%;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      color: #222;
+    }
+
+    .info {
+      text-align: left;
+      margin: 1rem 0;
+    }
+
+    .info p {
+      margin: 0.5rem 0;
+      font-size: 1rem;
+    }
+
+    .info strong {
+      color: #555;
+    }
+
+    .links {
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .links a {
+      text-decoration: none;
+      background: #3273dc;
+      color: white;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: 0.2s ease;
+    }
+
+    .links a:hover {
+      background: #2759a5;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Your Compliance Advisor</h1>
+    <div class="info">
+      <p><strong>Name:</strong> Olivia Developer</p>
+      <p><strong>Partner ID:</strong> 943678</p>
+      <p><strong>Tasks Completed:</strong> 74</p>
+      <p><strong>Status:</strong> ✅ Active</p>
+    </div>
+
+    <div class="links">
+      <a href="https://wa.me/15878825107" target="_blank">WhatsApp</a>
+      <a href="https://t.me/username" target="_blank">Telegram</a>
+      <a href="mailto:mailer.mavedeveloperinc@gmail.com">Gmail</a>
+    </div>
+  </div>
+</body>
+</html>
